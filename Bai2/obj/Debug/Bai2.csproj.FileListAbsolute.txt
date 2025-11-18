@@ -1,0 +1,11 @@
+D:\Khanh\Lập trình trực quan\Thực hành\BTH3_HuynhLongBaoKhanh_24520781\Bai2\bin\Debug\Bai2.exe.config
+D:\Khanh\Lập trình trực quan\Thực hành\BTH3_HuynhLongBaoKhanh_24520781\Bai2\bin\Debug\Bai2.exe
+D:\Khanh\Lập trình trực quan\Thực hành\BTH3_HuynhLongBaoKhanh_24520781\Bai2\bin\Debug\Bai2.pdb
+D:\Khanh\Lập trình trực quan\Thực hành\BTH3_HuynhLongBaoKhanh_24520781\Bai2\obj\Debug\Bai2.csproj.AssemblyReference.cache
+D:\Khanh\Lập trình trực quan\Thực hành\BTH3_HuynhLongBaoKhanh_24520781\Bai2\obj\Debug\Bai2.Form1.resources
+D:\Khanh\Lập trình trực quan\Thực hành\BTH3_HuynhLongBaoKhanh_24520781\Bai2\obj\Debug\Bai2.Properties.Resources.resources
+D:\Khanh\Lập trình trực quan\Thực hành\BTH3_HuynhLongBaoKhanh_24520781\Bai2\obj\Debug\Bai2.csproj.GenerateResource.cache
+D:\Khanh\Lập trình trực quan\Thực hành\BTH3_HuynhLongBaoKhanh_24520781\Bai2\obj\Debug\Bai2.csproj.CoreCompileInputs.cache
+D:\Khanh\Lập trình trực quan\Thực hành\BTH3_HuynhLongBaoKhanh_24520781\Bai2\obj\Debug\Bai2.exe
+D:\Khanh\Lập trình trực quan\Thực hành\BTH3_HuynhLongBaoKhanh_24520781\Bai2\obj\Debug\Bai2.pdb
+D:\Khanh\Lập trình trực quan\Thực hành\BTH3_HuynhLongBaoKhanh_24520781\Bai2\obj\Debug\Bai2.exe.config
